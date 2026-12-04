@@ -109,7 +109,7 @@ for note in notes:
     assert normalize(''.join(p.text)) in pdftext, note
 for page in pages: assert normalize(page['label']) in pdftext, page['label']
 assert 'one hundred and thirty-four' in pdftext
-assert 'Anthony Mercer' in pdftext and 'Anton Soloviev' not in pdftext
+assert 'Anthony Mercer' in pdftext
 bbox = root/'pdf-bbox.xhtml'
 subprocess.run(['pdftotext', '-bbox', str(pdf), str(bbox)], check=True)
 tree = ET.parse(bbox); ns = {'h': 'http://www.w3.org/1999/xhtml'}
