@@ -187,6 +187,6 @@ New versions are released under the [PolyForm Noncommercial License 1.0.0](LICEN
 
 See [Contributing](CONTRIBUTING.md). Bring a concrete learner improvement or a
 source/model correction with evidence. New code, English and diagrams are
-[PolyForm Noncommercial 1.0.0](LICENSE), Copyright (c) 2026 Anthony Mercer. Historical pages are
+[PolyForm Noncommercial 1.0.0](LICENSE), Copyright (c) 2026-2027 Anthony Mercer. Historical pages are
 public domain; Noto Serif uses SIL OFL 1.1. See
 [third-party notices](THIRD_PARTY_NOTICES.md).
